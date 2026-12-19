@@ -17,7 +17,6 @@ for v in dmc12_{1,2,3}_{auto,manual}; do
   done
   cp -a "$src/$v" "$tmp/item/"
 done
-sed -i "s/^\$ITEM_ID .*/\$ITEM_ID $id/" "$tmp/item/workshopconfig.ini"
 test -d "$root"
 if [[ -e "$root/$id" ]]; then
   grep -q 'DeLorean DMC-12' "$root/$id/workshopconfig.ini" || { echo "ID occupied by another item"; exit 1; }
