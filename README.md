@@ -4,6 +4,14 @@
 
 ![DeLorean DMC-12](previewimage.png)
 
+## History
+
+The first production DeLoreans left the factory at Dunmurry, outside Belfast, in January 1981. Giorgetto Giugiaro gave the two-seater its low wedge profile, while Lotus helped turn the project into a production car. Brushed stainless-steel panels covered a glassfibre body, and the gullwing doors rose from a wide central spine in the roof.
+
+Behind the seats sat a 2.85-litre Peugeot-Renault-Volvo V6. Buyers could choose a five-speed manual or a three-speed automatic transmission. A more subtle distinction between cars lay at the opposite end.
+
+The earliest bonnets had two pressed grooves and a small flap giving direct access to the fuel filler. During 1981 the flap disappeared, so owners lifted the bonnet to refuel. The final design lost the grooves as well and gained a DeLorean badge. Those three bonnet designs, each paired with both transmissions, account for the six cars in this collection. Production ended in 1982, with some cars sold as 1983 models.
+
 ## Installation
 
 1. [Download 900000012.zip](https://github.com/Infiltrator-Projects/DeLorean-DMC-12-Production/raw/refs/heads/main/production/900000012.zip).
