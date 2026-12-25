@@ -1,0 +1,235 @@
+{
+  "id": "900000012",
+  "repo": "DeLorean-DMC-12-Production",
+  "pack": "DeLorean-DMC-12-Production",
+  "series": 12,
+  "brand": "DMC",
+  "mark": "DMC 12",
+  "title": "DeLorean DMC-12",
+  "note": "DeLorean DMC-12 covers 6 configurations with in-game availability spanning 1981–1983. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "DeLorean DMC-12 covers 6 configurations with in-game availability spanning 1981–1983. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 6,
+  "vehicles": {
+    "dmc12_1_manual": {
+      "name": "DeLorean DMC-12 (1981 fuel flap | 5-speed manual)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"DeLorean DMC-12 (1981 fuel flap | 5-speed manual)\"",
+        "$DESCRIPTION_STR \"2849 cc PRV V6, 97 kW, 208 Nm; 5-speed manual; brushed stainless steel.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 177",
+        "$MOVEMENT_POWER_KW 97",
+        "$MOVEMENT_EMPTY_WEIGHT 1.29",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.54 0.245 -2.10",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1981 1981",
+        "$SKILL_PERSONAL 1",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY_STR \"United Kingdom\""
+      ],
+      "count": 2,
+      "speed": 177,
+      "siren": false,
+      "paint": [
+        0,
+        1
+      ],
+      "gears": [
+        19.516,
+        50.442,
+        87.91,
+        130.379,
+        177.0
+      ]
+    },
+    "dmc12_1_auto": {
+      "name": "DeLorean DMC-12 (1981 fuel flap | 3-speed automatic)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"DeLorean DMC-12 (1981 fuel flap | 3-speed automatic)\"",
+        "$DESCRIPTION_STR \"2849 cc PRV V6, 97 kW, 208 Nm; 3-speed automatic; brushed stainless steel.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 97",
+        "$MOVEMENT_EMPTY_WEIGHT 1.32",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.54 0.245 -2.10",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1981 1981",
+        "$SKILL_PERSONAL 1",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY_STR \"United Kingdom\""
+      ],
+      "count": 2,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        0,
+        1
+      ],
+      "gears": [
+        37.739,
+        97.545,
+        170.0
+      ]
+    },
+    "dmc12_2_manual": {
+      "name": "DeLorean DMC-12 (1981 grooved bonnet | 5-speed manual)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"DeLorean DMC-12 (1981 grooved bonnet | 5-speed manual)\"",
+        "$DESCRIPTION_STR \"2849 cc PRV V6, 97 kW, 208 Nm; 5-speed manual; brushed stainless steel.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 177",
+        "$MOVEMENT_POWER_KW 97",
+        "$MOVEMENT_EMPTY_WEIGHT 1.29",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.54 0.245 -2.10",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1981 1981",
+        "$SKILL_PERSONAL 1",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY_STR \"United Kingdom\""
+      ],
+      "count": 2,
+      "speed": 177,
+      "siren": false,
+      "paint": [
+        0,
+        1
+      ],
+      "gears": [
+        19.516,
+        50.442,
+        87.91,
+        130.379,
+        177.0
+      ]
+    },
+    "dmc12_2_auto": {
+      "name": "DeLorean DMC-12 (1981 grooved bonnet | 3-speed automatic)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"DeLorean DMC-12 (1981 grooved bonnet | 3-speed automatic)\"",
+        "$DESCRIPTION_STR \"2849 cc PRV V6, 97 kW, 208 Nm; 3-speed automatic; brushed stainless steel.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 97",
+        "$MOVEMENT_EMPTY_WEIGHT 1.32",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.54 0.245 -2.10",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1981 1981",
+        "$SKILL_PERSONAL 1",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY_STR \"United Kingdom\""
+      ],
+      "count": 2,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        0,
+        1
+      ],
+      "gears": [
+        37.739,
+        97.545,
+        170.0
+      ]
+    },
+    "dmc12_3_manual": {
+      "name": "DeLorean DMC-12 (1982–83 flat bonnet | 5-speed manual)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"DeLorean DMC-12 (1982–83 flat bonnet | 5-speed manual)\"",
+        "$DESCRIPTION_STR \"2849 cc PRV V6, 97 kW, 208 Nm; 5-speed manual; brushed stainless steel.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 177",
+        "$MOVEMENT_POWER_KW 97",
+        "$MOVEMENT_EMPTY_WEIGHT 1.29",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.54 0.245 -2.10",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1982 1983",
+        "$SKILL_PERSONAL 1",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY_STR \"United Kingdom\""
+      ],
+      "count": 2,
+      "speed": 177,
+      "siren": false,
+      "paint": [
+        0,
+        1
+      ],
+      "gears": [
+        19.516,
+        50.442,
+        87.91,
+        130.379,
+        177.0
+      ]
+    },
+    "dmc12_3_auto": {
+      "name": "DeLorean DMC-12 (1982–83 flat bonnet | 3-speed automatic)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"DeLorean DMC-12 (1982–83 flat bonnet | 3-speed automatic)\"",
+        "$DESCRIPTION_STR \"2849 cc PRV V6, 97 kW, 208 Nm; 3-speed automatic; brushed stainless steel.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 97",
+        "$MOVEMENT_EMPTY_WEIGHT 1.32",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.54 0.245 -2.10",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1982 1983",
+        "$SKILL_PERSONAL 1",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY_STR \"United Kingdom\""
+      ],
+      "count": 2,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        0,
+        1
+      ],
+      "gears": [
+        37.739,
+        97.545,
+        170.0
+      ]
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "a4a9ac",
+      "service": 0,
+      "seams": [
+        0.282,
+        0.668
+      ]
+    },
+    "1": {
+      "rgb": "898b89",
+      "service": 0,
+      "seams": [
+        0.282,
+        0.668
+      ]
+    }
+  }
+}
