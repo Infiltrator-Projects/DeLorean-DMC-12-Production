@@ -1,0 +1,40 @@
+{
+  "kind": "car",
+  "map": {
+    "dmc12_1_manual": "dmc",
+    "dmc12_1_auto": "dmc",
+    "dmc12_2_manual": "dmc",
+    "dmc12_2_auto": "dmc",
+    "dmc12_3_manual": "dmc",
+    "dmc12_3_auto": "dmc"
+  },
+  "profiles": {
+    "dmc": {
+      "side": [
+        85,
+        76,
+        43,
+        68,
+        49,
+        62,
+        95,
+        56,
+        116,
+        45,
+        126,
+        42,
+        153,
+        42,
+        174,
+        46,
+        192,
+        51,
+        197,
+        66
+      ],
+      "references": [
+        "https://www.hagerty.com/media/market-trends/deloreans-dmc-12-blazed-an-88-mph-path-to-collector-status/"
+      ]
+    }
+  }
+}
